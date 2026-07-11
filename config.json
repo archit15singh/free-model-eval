@@ -1,0 +1,41 @@
+{
+  "models": [
+    {
+      "id": "opencode/big-pickle",
+      "name": "Big Pickle",
+      "variants": ["default"]
+    },
+    {
+      "id": "opencode/deepseek-v4-flash-free",
+      "name": "DeepSeek V4 Flash",
+      "variants": ["default", "high", "max"]
+    },
+    {
+      "id": "opencode/hy3-free",
+      "name": "Hy3 Free",
+      "variants": ["default", "high"]
+    },
+    {
+      "id": "opencode/mimo-v2.5-free",
+      "name": "MiMo V2.5 Free",
+      "variants": ["default", "high"]
+    },
+    {
+      "id": "opencode/nemotron-3-ultra-free",
+      "name": "Nemotron 3 Ultra",
+      "variants": ["default", "high"]
+    },
+    {
+      "id": "opencode/north-mini-code-free",
+      "name": "North Mini Code",
+      "variants": ["default", "high"]
+    }
+  ],
+  "runs_per_test": 3,
+  "delay_seconds": 2,
+  "max_retries": 2,
+  "grading": {
+    "judges_per_solution": 2,
+    "dimensions": ["correctness", "readability", "efficiency", "idiomatic", "instructions"]
+  }
+}

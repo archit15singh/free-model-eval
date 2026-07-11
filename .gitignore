@@ -1,0 +1,37 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Results (generated data)
+results/solutions/
+results/grades/
+results/eval_progress.json
+results/grade_progress.json
+results/scores.json
+results/ranking.md
+results/eval.log
+results/*.log
+
+# Temp outputs
+binary_search.py
+fizzbuzz.py
+flattenArray.js
+lru_cache.py
+merge.py
+rate_limiter.py
+safe_get.py
+sum_even.py
+sum_even_fixed.py
+employees.py
+test_sum_even.py
+test_merge_sorted.py
+test_merge.py
+*.js
+
+# Pytest
+.pytest_cache/
+
+# OS
+.DS_Store
